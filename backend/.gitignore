@@ -1,0 +1,8 @@
+
+*.exe
+*.dll
+tessdata/
+*.1.html
+.env
+node_modules/
+.env
